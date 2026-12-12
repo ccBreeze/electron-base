@@ -6,7 +6,14 @@ import prettier from '@vue/eslint-config-prettier'
 
 export default withVueTs(
   {
-    ignores: ['**/node_modules/**', 'dist/**', 'out/**', '.pnpm-store/**', '.gitignore'],
+    ignores: [
+      '**/node_modules/**',
+      'dist/**',
+      'out/**',
+      'docs/src/.vitepress/{cache,dist}/**',
+      '.pnpm-store/**',
+      '.gitignore',
+    ],
   },
   electronConfig,
   tseslint.configs.recommended,

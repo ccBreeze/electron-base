@@ -1,6 +1,7 @@
 node_modules
 dist
 out
+docs/src/.vitepress/cache
 .DS_Store
 
 logs
